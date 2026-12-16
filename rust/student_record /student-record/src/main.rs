@@ -190,11 +190,11 @@ fn main() {
     };
 
     // Display the results
-//     println!("First student added. ID: {}", first_student_id);
-//     println!("Second student added. ID: {}", second_student_id);
-//     println!("Average score: {}", average_score);
-//     println!("Removed student ID: {}", removed_student_id);
-//     println!("Students remaining: {}", student_records.len());
+    println!("First student added. ID: {}", first_student_id);
+    println!("Second student added. ID: {}", second_student_id);
+    println!("Average score: {}", average_score);
+    println!("Removed student ID: {}", removed_student_id);
+    println!("Students remaining: {}", student_records.len());
 }
 
 

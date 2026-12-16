@@ -45,4 +45,12 @@ impl TodoList{
 
 
 }
+pub fn age_cal( age: u32 ) -> Result<u32, String>{
+    if age > 30 {
+Err("cannot exceed 30".to_string() )
+    }
+    else {
+Ok( age)
+    }
+}
 

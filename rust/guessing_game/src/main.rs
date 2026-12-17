@@ -63,6 +63,7 @@ fn main() {
             println!("The secret number was {secret_number}. Better luck next time!");
             break; // exit the loop 
         }
+        
     }
 }
 

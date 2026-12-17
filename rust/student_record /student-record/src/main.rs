@@ -23,7 +23,7 @@ impl Student {
 }
 
 impl StudentRecords {
-    
+    // Creates an empty student records vector
     fn new() -> Self {
         Self {
             students: Vec::new(),
